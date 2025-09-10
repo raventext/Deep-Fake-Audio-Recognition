@@ -101,15 +101,5 @@ Our models showed **high accuracy on the ASVspoof 2019 dataset**, proving their 
 - **Graph Neural Networks**: Capture relationships between audio features more effectively.
 - **Quantum Computing**: Explore faster computation for deepfake detection models.
 
----
-
-### 👨‍💻 Contributors
-- Kavya Verma  
-- Ojas Kulkarni  
-- Sagnik Samanta  
-- **Kabir Gulati**  
-- Divyanshi Mittal  
-- Muzaffar Ahmad Dar  
-- C. L. Biji  
 
 ---
